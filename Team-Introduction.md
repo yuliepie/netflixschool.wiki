@@ -17,12 +17,26 @@
 ## Seokkyun
 - **Role:** Team Member
 - **Position:** BE(Back-End), FE(Front-End), Data analysis
-- **Stack:** 
+- **Stack:** Conda, jupyter, pandas, matplotlib, nltk, Flask, Flask-restx, sqlAlchemy, MySql, React, mui
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
-### Common
+### Data Analysis
+- 영어 단어 및 컨텐츠 자막 데이터 정제 및 분석
+- NEI 수식 정의
 
+### Back-End
+- API 설계 및 구현
+  - Netflix 컨텐츠 정보 조회 기능 구현
+  - Netflix NEI 랭킹 조회 기능 구현
+  - 레벨 별 오늘의 문장과 퀴즈 조회 기능 구현
+  - 레벨 테스트 조회 및 채점 기능 구현
+- DB 설계 및 구현
+
+### Front-End
+- NEI 랭킹 페이지
+  - 무한 스크롤 기능 구현
+  - 라디오버튼과 Slider를 활용한 NEI 필터링 및 정렬 기능 구현
 </details>
 
 ## Keongmin
