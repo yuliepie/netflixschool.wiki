@@ -6,11 +6,19 @@
 ## Hanbyul
 - **Role:** Team Leader
 - **Position:** BE(Back-End), Data analysis
-- **Stack:** selenium, Flask, mysql, pandas, s3
+- **Stack:** selenium, Flask, mysql, pandas, s3, jupyter, sqlAlchemy, MySql
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
-### Common
+### Data Analysis
+- 영어 단어 및 컨텐츠 자막 데이터 정제 및 분석
+- 넷플릭스 자막 데이터 다운로드 및 작품 정보 크롤링 자동화 프로그램 작성
+
+### Back-End
+- 백엔드 개발환경 세팅 (DB migrate)
+- API 설계 및 구현
+   - 레벨 테스트 조회 알고리즘 수정
+
 
 </details>
 
