@@ -79,6 +79,22 @@
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
-### Common
+### Data Processing & Analysis
+- 영어 난이도 레벨 정의
+- 수집한 영단어의 연관성, 경향성을 분석해 공통레벨로 통합 (시각화자료, 히트맵 사용)
+- 자막 데이터에서 단어와 문장을 추출하는 알고리즘과 그 과정에 필요한 각종 logic을 구현
+ - 변형형 확인
+ - 유효문장 확인
+ - 대소문자, 동음이의어 처리
+ - compound 단어 처리
+- NEI 지수 로직 정의
+
+### Back-End
+- 데이터베이스 스키마 & API 설계 참여
+- 자막 데이터 저장 파이프라인 스크립트 설계
+- Amazon RDS 연결
+- 로컬 개발환경 셋업 스크립트 & 프로세스 위키 작성
+- Azure VM, NGINX, uwsgi 사용해 배포
+
 
 </details>
